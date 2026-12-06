@@ -112,7 +112,7 @@ Install doxygen, ensure the doxygen exectuable is in the PATH.
 
 https://www.doxygen.nl/download.html#srcbin 
 
-Tested with doxygen 1.9.4.
+Tested with doxygen 1.18.0.
 
 Install GraphViz, ensure the GraphViz executable to the PATH.
 

@@ -28,5 +28,5 @@ jobs:
           work_dir: ${{ github.workspace }}
           docs_dir: ${{ github.workspace }}/doc
           args: evalkit-doc
-          version: 1.8.15
+          version: 1.18.0
           publish: ${{ github.event_name == 'pull_request' && 'false' || github.event_name == 'push' && 'true' }}
