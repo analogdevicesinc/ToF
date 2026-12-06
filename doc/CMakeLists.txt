@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.14)
-project(evalkit-doc)
+project(evalkit-doc LANGUAGES NONE)
 
 find_program(DOXYGEN_PATH doxygen)
 if (NOT DOXYGEN_PATH)
@@ -78,5 +78,6 @@ add_custom_target(evalkit-doc
 )
 
 ############### Install the documentation in the system #######################
+set(CMAKE_INSTALL_LIBDIR lib)
 include(GNUInstallDirs)
 install(DIRECTORY ${CMAKE_CURRENT_BINARY_DIR}/doxygen_doc/html/ DESTINATION ${CMAKE_INSTALL_DOCDIR})
